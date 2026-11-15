@@ -1,0 +1,122 @@
+.map-edit-toggle {
+  position: absolute;
+  top: 118px;
+  right: 24px;
+  z-index: 520;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--paper);
+  color: var(--pine);
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.map-edit-panel {
+  position: absolute;
+  bottom: 79px;
+  left: 24px;
+  right: 65px;
+  z-index: 520;
+  max-width: 390px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--paper);
+  color: var(--pine);
+  box-shadow: 0 3px 16px #173b3520;
+  font-size: 12px;
+}
+
+.map-edit-heading,
+.map-edit-heading strong,
+.map-edit-buttons,
+.map-edit-history li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.map-edit-heading,
+.map-edit-history li {
+  justify-content: space-between;
+}
+
+.map-edit-heading button {
+  display: grid;
+  place-items: center;
+  padding: 3px;
+  background: transparent;
+}
+
+.map-edit-buttons {
+  flex-wrap: wrap;
+  margin-top: 9px;
+}
+
+.map-edit-buttons button,
+.map-edit-history button,
+.map-return-panel > button,
+.map-return-panel > a {
+  padding: 7px 9px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #f0f5ea;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.map-edit-buttons .map-edit-save {
+  background: var(--lime);
+}
+
+.map-edit-panel p {
+  margin: 8px 0;
+  color: #4c6457;
+  line-height: 1.45;
+}
+
+.map-edit-history {
+  max-height: min(110px, 16dvh);
+  padding: 0;
+  margin: 9px 0 0;
+  overflow: auto;
+  list-style: none;
+}
+
+.map-edit-history li {
+  padding: 5px 0;
+  border-top: 1px solid var(--line);
+}
+
+.map-return-panel > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.map-return-panel > button {
+  margin-top: 8px;
+}
+
+.map-quadrant-label {
+  background: #f1f9fa;
+  color: #24576a;
+  font-weight: 700;
+}
+
+@media(max-width:800px) {
+  .map-edit-toggle {
+    top: 108px;
+    right: 16px;
+  }
+  .map-edit-panel {
+    bottom: 64px;
+    left: 16px;
+    right: 57px;
+  }
+}
