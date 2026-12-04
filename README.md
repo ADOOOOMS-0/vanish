@@ -5,3 +5,6 @@ Vanish was built with the help of Codex as a substitude for The JetLag Game's ma
 Any questions, comments, or concerns can be directed to adooms.alt@gmail.com
 
 Thanks for trying it out!
+
+
+Live link: vanish-latendi.vercel.app
